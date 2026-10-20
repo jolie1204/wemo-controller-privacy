@@ -42,7 +42,7 @@
 <body>
   <main>
     <h1>Privacy Policy for Wemo Controller</h1>
-    <p><strong>Effective date:</strong> September 28, 2026</p>
+    <p><strong>Effective date:</strong> October 19, 2026</p>
 
     <p>Wemo Controller is an independent Android and iOS app for controlling compatible legacy Wemo devices on your local home network.</p>
     <p>For app details and compatibility notes, see <a href="local-wemo-control.html">Local Wemo Control for legacy Wemo devices</a>.</p>
@@ -53,6 +53,13 @@
 
     <h2>Stored on your device</h2>
     <p>The app may save known compatible devices, local descriptor/control URLs, favorites, rooms, display order, custom labels, and last-known state on your phone or tablet. You can remove this locally stored data by clearing app storage or uninstalling the app.</p>
+
+    <h2>Optional Wi-Fi-linked places (Android 4.2.0 and later)</h2>
+    <p>Automatic place selection is off until you explicitly link your current Wi-Fi access point to a place. Android requires precise location permission and enabled location services to read that access point&#x27;s identifier (BSSID). This feature uses the connected access point while the app is in the foreground; it does not request GPS coordinates, scan for nearby Wi-Fi networks, or track your location in the background.</p>
+    <p>The app stores a keyed hash of the access point identifier and its place association privately on your device, not the raw BSSID. These associations are excluded from Android cloud backup and device transfer. The app does not send them or the BSSID to developer servers or attach them to advertising requests. A hashed identifier is not necessarily anonymous. You can forget links in Organize places, revoke the location permission in Android settings, or continue selecting places manually. Clearing app storage or uninstalling removes the locally stored associations.</p>
+
+    <h2>Optional Insight energy reset (Android 4.2.0 and later)</h2>
+    <p>For supported Insight devices, you can explicitly request an energy usage reset over your local network after reviewing its impact. The app stores a private local record of the request and its reported outcome, including device identity and request/review times, to prevent unintended repeat requests. A device acknowledgment does not prove that all history has been deleted. Resetting device counters does not automatically clear usage totals tracked separately on this phone or other phones. Clearing app storage does not reverse a reset already sent to a device.</p>
 
     <h2>Optional weather (Android 3.2.0 and later)</h2>
 
