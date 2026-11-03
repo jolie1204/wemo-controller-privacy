@@ -42,7 +42,7 @@
 <body>
   <main>
     <h1>Privacy Policy for Wemo Controller</h1>
-    <p><strong>Effective date:</strong> October 19, 2026</p>
+    <p><strong>Effective date:</strong> November 3, 2026</p>
 
     <p>Wemo Controller is an independent Android and iOS app for controlling compatible legacy Wemo devices on your local home network.</p>
     <p>For app details and compatibility notes, see <a href="local-wemo-control.html">Local Wemo Control for legacy Wemo devices</a>.</p>
@@ -52,7 +52,14 @@
     <p>This local Wemo device information is used to show, organize, refresh, and control devices in the app. The app does not require a Belkin cloud account and does not send local Wemo device names, IP addresses, rooms, or status information to a developer-operated server.</p>
 
     <h2>Stored on your device</h2>
-    <p>The app may save known compatible devices, local descriptor/control URLs, favorites, rooms, display order, custom labels, and last-known state on your phone or tablet. You can remove this locally stored data by clearing app storage or uninstalling the app.</p>
+    <p>The app may save known compatible devices, local descriptor/control URLs, groups, favorites, rooms, display order, custom labels, appearance preferences, and last-known state on your phone or tablet. You can remove this locally stored data by clearing app storage or uninstalling the app.</p>
+
+    <h2>Optional group configuration sharing (Android 4.3.0 and later)</h2>
+    <p>When you choose to share groups, the app transfers only the selected group configuration: group identifiers and names, member device identifiers (UPnP UDNs, which may contain device serial numbers), display names and model labels, source place name, export time, and favorite preferences if you choose to include them. The recipient separately chooses whether to apply favorites to new groups. The group payload does not include device IP addresses, Wi-Fi passwords, device credentials, rules databases, schedules, or current power state. Sharing configuration does not switch Wemo devices or change their rules.</p>
+    <p>Local receiving is temporary and requires you to open the receiving screen. The app advertises a receiver on the selected local network; other devices on that network can see its local network address and a random session identifier. It does not advertise your personal name or phone name. A receiving code reduces accidental or unwanted transfers but is itself sent unencrypted. Transfers use unencrypted local HTTP/SOAP; use a trusted home network. The code does not encrypt the data or establish another person's identity.</p>
+    <p>The recipient reviews groups and explicitly chooses whether to save them. Received groups not selected for saving are held in memory and discarded when you decline, leave the receiving screen, or the session ends. A save you already confirmed may finish after you leave. There is no automatic background synchronization or developer-operated group-sharing server.</p>
+    <p>For JSON export and import, you choose a document through the system file picker. A selected document provider may store the file in a cloud account or make it accessible under that provider's settings and privacy policy. Files are not encrypted by this app. The app does not automatically upload group files to a developer server, take persistable document-access permissions, or create a separate private copy of your exported file. Importing requires review and an explicit save.</p>
+    <p>Saved groups remain in the receiving app until you edit or remove them. Removing a group or clearing this app's storage does not delete exported files or copies saved on another device or in a document provider. You manage those copies in the relevant app or provider.</p>
 
     <h2>Optional Wi-Fi-linked places (Android 4.2.0 and later)</h2>
     <p>Automatic place selection is off until you explicitly link your current Wi-Fi access point to a place. Android requires precise location permission and enabled location services to read that access point&#x27;s identifier (BSSID). This feature uses the connected access point while the app is in the foreground; it does not request GPS coordinates, scan for nearby Wi-Fi networks, or track your location in the background.</p>
