@@ -43,7 +43,7 @@
 <body>
   <main>
     <h1>Privacy Policy for Wemo Controller</h1>
-    <p><strong>Effective date:</strong> December 14, 2026</p>
+    <p><strong>Effective date:</strong> December 15, 2026</p>
 
     <p>Wemo Controller is an independent Android and iOS app for controlling compatible legacy Wemo devices on your local home network.</p>
     <p>For app details and compatibility notes, see <a href="local-wemo-control.html">Local Wemo Control for legacy Wemo devices</a>.</p>
@@ -54,6 +54,15 @@
 
     <h2>Stored on your device</h2>
     <p>The app may save known compatible devices, local descriptor/control URLs, groups, favorites, rooms, display order, custom labels, appearance preferences, and last-known state on your phone or tablet. You can remove this locally stored data by clearing app storage or uninstalling the app.</p>
+
+    <h2>Sharing Home settings by QR code (Android 4.4.3 and later)</h2>
+    <p>You choose which devices to share. The QR code and matching text contain readable room names, local nicknames and favorite settings. A randomized tag based on each device identifier helps the other phone match a device it already knows. The app does not include Wi-Fi passwords, Matter pairing credentials or device addresses in these fields.</p>
+    <p>Anyone with the code can read or reuse it. Share it only with someone you trust. On the receiving phone, review each proposed change and select the settings you want to save. Changes stay in the app and do not rename the physical device or change its network.</p>
+    <p>Wemo Controller does not upload the code to our servers. If you copy the text or use another app to scan or send the code, your clipboard service or that app may keep a copy.</p>
+
+    <h2>Smart Home Status links (Android 4.4.3 and later)</h2>
+    <p>The family invitation QR code and share link open Smart Home Status on the Apple App Store. They contain no Home settings. The links include a campaign label for the part of the app where you found them. Opening a link connects you to Apple. If you send the link through another app, that app handles delivery.</p>
+    <p>Wemo Controller remembers on this phone whether to show the Home invitation and when it may appear again.</p>
 
     <h2>Optional group configuration sharing (Android 4.3.0 and later)</h2>
     <p>When you choose to share groups, the app transfers only the selected group configuration: group identifiers and names, member device identifiers (UPnP UDNs, which may contain device serial numbers), display names and model labels, source place name, export time, and favorite preferences if you choose to include them. The recipient separately chooses whether to apply favorites to new groups. The group payload does not include device IP addresses, Wi-Fi passwords, device credentials, rules databases, schedules, or current power state. Sharing configuration does not switch Wemo devices or change their rules.</p>
