@@ -29,3 +29,11 @@ unsaved data, already-confirmed save completion, user-selected JSON/cloud provid
 and independent file/recipient retention. Existing advertising/consent and other
 app disclosures remain. Effective date November3,2026. Release evidence is in
 Android docs/4.3.0-release-plan.md; publication is independently checked there.
+
+## December 28, 2026 · Android 4.5.0 local checks
+
+The Android section explains temporary network checks, on-device goals,
+the 100-reading limit per place, seven calendar dates and removal or
+recovery of local data. HTML parse and comparison with the live original
+passed. The effective date and this section are the only policy changes.
+GO for policy publication. Confirm HTTP content before the app upload.
